@@ -50,4 +50,4 @@ The decoder drives a 5-bit shift register (`dot` shifts in 0, `dash` shifts in 1
 
 **Demo video:**
 
-[![Demo Video](screenshots/part2_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part2_demo_thumbnail.png)](https://github.com/user-attachments/assets/0f938aae-e78d-40f3-9948-27aff5abe3dd)
